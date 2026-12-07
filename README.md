@@ -3,16 +3,16 @@
 <br>__The editor uses Bezier curves of 3 and 4 degree__. The vector form looks like:
 ![Bezier3,4](/assets/images/03.png)
 <br>Vectors have two coordinates (x,y) and point to Control points and points of the curve.<br>
-__Control point P4 of B4__ — controls the middle part of the curve.
+__Control point P4 of B4__&nbsp; — controls the middle part of the curve.
 
 The editor has six ways to construct airfoils :
 
-* __B2+__ — two Bezier-4
-* __B3+__ — two Bezier-4 &nbsp;& &nbsp;Bezier-3
-* __B4__ &nbsp; — four Bezier-3
-* __B5__ &nbsp; — five&nbsp; Bezier-3
-* __HB__ &nbsp; — __Half__ of foil : &nbsp;two Bezier-4 &nbsp; & &nbsp; Bezier-3 &nbsp;camber
-* __HA__ &nbsp; — __Half__ of foil : &nbsp;two Bezier-3 &nbsp; & &nbsp; __Arc__ &nbsp;camber line
+* __B2+__&nbsp; — two Bezier-4
+* __B3+__&nbsp; — two Bezier-4 &nbsp;& &nbsp;Bezier-3
+* __B4__&nbsp; &nbsp; — four Bezier-3
+* __B5__&nbsp; &nbsp; — five&nbsp; Bezier-3
+* __HB__&nbsp; &nbsp; — __Half__ of foil : &nbsp;two Bezier-4 &nbsp; & &nbsp; Bezier-3 &nbsp;camber
+* __HA__&nbsp; &nbsp; — __Half__ of foil : &nbsp;two Bezier-3 &nbsp; & &nbsp; __Arc__ &nbsp;camber line
 
 After selecting the airfoil construction method, you can drag the control points to achieve the desired shape.
 
@@ -43,10 +43,10 @@ Service window is a text. You can view, edit, clear and redefine click points at
 
 Example for __JavaFoil__ ( must run in parallel with __pikFoil__ ):<br>
  - On the main window press button '__Click Seq.__' and ADD points in the window "Click Sequence...":
- - press button: __ADD__ , move mouse and click __JavaFoil__ Tab: __"Geometry"__ &nbsp; —> &nbsp; 1.&nbsp; 1176, 41 &nbsp; &nbsp; &nbsp; &nbsp; ! lines like these<br>
- - press button: __ADD__ , move mouse and click button: __"Paste( Text )"__ &nbsp; &nbsp; &nbsp;&nbsp; —> &nbsp; 2.&nbsp; 1405, 758 &nbsp; &nbsp; &nbsp; ! will be added<br>
- - press button: __ADD__ , move mouse and click __JavaFoil__ Tab: __"Polar"__ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; —> &nbsp; 3.&nbsp; 1596, 38<br>
- - press button: __ADD__ , move mouse and click button: __"Analyze it"__ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; —> &nbsp; 4.&nbsp; 1348, 719<br>
+ - press button: __ADD__ , move mouse and click __JavaFoil__ Tab: __"Geometry"__&nbsp; &nbsp; —> &nbsp; 1.&nbsp; 1176, 41 &nbsp; &nbsp; &nbsp; &nbsp; ! lines like these<br>
+ - press button: __ADD__ , move mouse and click button: __"Paste( Text )"__ &nbsp; &nbsp; &nbsp; &nbsp; —> &nbsp; 2.&nbsp; 1405, 758 &nbsp; &nbsp; &nbsp; ! will be added<br>
+ - press button: __ADD__ , move mouse and click __JavaFoil__ Tab: __"Polar"__&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; —> &nbsp; 3.&nbsp; 1596, 38<br>
+ - press button: __ADD__ , move mouse and click button: __"Analyze it"__ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; —> &nbsp; 4.&nbsp; 1348, 719<br>
 
 The sequence of 4 clicks is ready. The window "Click Sequence..." may be closed( e.g. by &lt;Esc> ).
 
