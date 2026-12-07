@@ -43,10 +43,10 @@ Service window is a text. You can view, edit, clear and redefine click points at
 
 Example for __JavaFoil__ ( must run in parallel with __pikFoil__ ):<br>
  - On the main window press button '__Click Seq.__' and ADD points in the window "Click Sequence...":
- - press button: __ADD__ , move mouse and click __JavaFoil__ Tab: __"Geometry"__ &nbsp; ——> &nbsp; 1.&nbsp; 1176, 41 &nbsp; &nbsp; &nbsp; &nbsp; ! lines like these<br>
- - press button: __ADD__ , move mouse and click button: __"Paste( Text )"__ &nbsp; &nbsp; &nbsp;&nbsp; ——> &nbsp; 2.&nbsp; 1405, 758 &nbsp; &nbsp; &nbsp; ! will be added<br>
- - press button: __ADD__ , move mouse and click __JavaFoil__ Tab: __"Polar"__ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ——> &nbsp; 3.&nbsp; 1596, 38<br>
- - press button: __ADD__ , move mouse and click button: __"Analyze it"__ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; ——> &nbsp; 4.&nbsp; 1348, 719<br>
+ - press button: __ADD__ , move mouse and click __JavaFoil__ Tab: __"Geometry"__ &nbsp; —> &nbsp; 1.&nbsp; 1176, 41 &nbsp; &nbsp; &nbsp; &nbsp; ! lines like these<br>
+ - press button: __ADD__ , move mouse and click button: __"Paste( Text )"__ &nbsp; &nbsp; &nbsp;&nbsp; —> &nbsp; 2.&nbsp; 1405, 758 &nbsp; &nbsp; &nbsp; ! will be added<br>
+ - press button: __ADD__ , move mouse and click __JavaFoil__ Tab: __"Polar"__ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; —> &nbsp; 3.&nbsp; 1596, 38<br>
+ - press button: __ADD__ , move mouse and click button: __"Analyze it"__ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; —> &nbsp; 4.&nbsp; 1348, 719<br>
 
 The sequence of 4 clicks is ready. The window "Click Sequence..." may be closed( e.g. by &lt;Esc> ).
 
