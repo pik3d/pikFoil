@@ -3,7 +3,7 @@
 <br>__The editor uses Bezier curves of 3 and 4 degree__. The vector form looks like:
 ![Bezier3,4](/assets/images/03.png)
 <br>Vectors have two coordinates (x,y) and point to Control points and points of the curve.<br>
-__Control point <font color=GREEN>P4 (green) of B4</font>__ — controls the middle part of the curve.
+__Control point <font color="GREEN">P4 of B4</font>__ — controls the middle part of the curve.
 
 The editor has six ways to construct airfoils :
 
